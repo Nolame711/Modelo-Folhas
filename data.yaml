@@ -1,0 +1,7 @@
+train: train/images
+val: valid/images
+test: test/images
+format: line_break
+nc: 1
+names:
+- leaf
